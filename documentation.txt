@@ -1,0 +1,50 @@
+“”“”“Welcome to the comprehensive inventory and sales management system with dynamic reports”‘’“”
+
+
+####EXPLANATION OF THE SYSTEM#####
+
+To design this comprehensive system, I focused on using functions to make my code cleaner and more organized. 
+I implemented different options that allow you to navigate efficiently and offer an interactive menu. 
+I also used what I learned in class, such as efficient coding techniques with clear functions and validations that help
+the system run smoothly.
+
+########PRACTICES########
+
+I used efficient practices such as using functions created in different files and then importing them into the main file so that the code looks clean. 
+I also made sure that each of these functions was interactive for the user.
+
+
+#####FUNCTIONS######
+
+The main functions of this system are: 
+1.agg_product()
+2.search_product()
+3.update_product()
+4.delete_product()
+5.register_sales()
+6.show_sales()
+7.quantity_by_product()
+
+######LISTS######
+
+The lists I used to create the system are: 
+
+1.products[]
+2.sales[]
+
+These help to store the product dictionaries with their keys and also
+the sales dictionaries with their customers. 
+
+######DIFFICULTIES IN DEVELOPING THE SYSTEM#######
+
+The obstacles I have encountered in this system are the implementation of the reporting module.
+I am unable to establish a connection between the quantities of each product to perform the statistics for each product and obtain
+
+
+
+
+
+
+
+
+
